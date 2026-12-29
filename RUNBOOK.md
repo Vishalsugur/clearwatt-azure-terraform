@@ -1,7 +1,7 @@
 # ClearWatt Runbook
 
 What to do when something goes wrong. Keep this short and update it after every incident.
-
+ 
 ## 1. "ClearWatt run failed" alert email
 
 1. Open **Application Insights** → *Failures* (or *Logs* → `requests | where success == false | order by timestamp desc`).
