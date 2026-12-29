@@ -1,0 +1,8 @@
+# Runtime dependencies (installed by Azure during deployment)
+azure-functions
+azure-identity
+azure-storage-blob
+pandas
+pyarrow
+requests
+tzdata

@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars (git-ignored) and fill in. Never commit the real file.
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "westeurope"
+name_suffix     = "vs01"
+alert_email     = "you@example.com"
+
+bidding_zone = "DE-LU"
+day_offset   = 0
+schedule     = "0 0 6 * * *"
+
+create_budget     = true
+monthly_budget    = 5
+budget_start_date = "2027-01-01T00:00:00Z"

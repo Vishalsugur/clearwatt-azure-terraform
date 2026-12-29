@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "CLEARWATT_SCHEDULE": "0 0 6 * * *",
+    "CLEARWATT_BIDDING_ZONE": "DE-LU",
+    "CLEARWATT_DAY_OFFSET": "0",
+    "CLEARWATT_SOURCES": "smard,energy-charts",
+    "CLEARWATT_LOCAL_DATA_DIR": "data"
+  }
+}
