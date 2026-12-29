@@ -3,7 +3,7 @@ name = "clearwatt"
 version = "0.1.0"
 description = "Daily day-ahead electricity price pipeline on Azure, built with Terraform and GitHub Actions"
 requires-python = ">=3.11"
-
+ 
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
