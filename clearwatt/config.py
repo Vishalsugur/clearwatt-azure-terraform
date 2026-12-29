@@ -55,6 +55,7 @@ class Settings:
     price_min: float = -600.0
     price_max: float = 4000.0
     sources: tuple[str, ...] = ("smard", "energy-charts")
+    
 
     @property
     def timezone(self) -> str:
