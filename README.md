@@ -156,6 +156,4 @@ Day-ahead prices for DE-LU: **Bundesnetzagentur | SMARD.de**, licence **CC BY 4.
 - Run the same layers on Databricks (Delta tables) for comparison
 - Freshness alert ("no successful run for 26 hours")
 
-## What I learned
 
-_Write 3–5 honest sentences here after building it, for example what surprised you about Terraform state, OIDC, Azure Functions or daylight saving time._
