@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass 
 
 # Bidding zones this pipeline knows, with the time zone that defines their delivery day.
 # Check the licence of a zone before you use it: the pipeline refuses data that is not CC BY.
