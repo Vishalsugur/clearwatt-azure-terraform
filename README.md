@@ -141,13 +141,6 @@ Day-ahead prices for DE-LU: **Bundesnetzagentur | SMARD.de**, licence **CC BY 4.
 | Negative prices | Only in October: 7 quarter hours (1.75 hours) on 2 days |
 | Tests | 30 (pytest) |
 
-**Azure (fill in after a few days of cloud runs):**
-
-| Metric | Value |
-|---|---|
-| Days running in Azure | _…_ |
-| Average run time | _…_ |
-| Failed runs / alerts received | _…_ |
 
 ## Possible next steps
 
